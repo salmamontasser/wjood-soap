@@ -4,18 +4,31 @@
 
 React 19 + TypeScript + Vite + Tailwind CSS v4 + Motion.
 
-## التشغيل
+**الموقع:** https://salmamontasser.github.io/wjood-soap/
+
+## الريبو متقسّم إزاي
+
+- `source/`: الكود (المشروع اللي بتعدّل فيه).
+- `index.html` و `assets/` و `favicon.png` في الجذر: الموقع بعد البناء، وده اللي GitHub Pages بينشره. **ما تعدّلش فيهم بإيدك.**
+
+## التشغيل والتعديل
 
 ```bash
+cd source
 npm install
 npm run dev
 ```
 
-للبناء: `npm run build` (الناتج في `dist/`).
+بعد ما تخلص تعديل، ابني الموقع عشان النسخة المنشورة تتحدّث، وبعدين اعمل commit و push:
+
+```bash
+cd source
+npm run build
+```
 
 ## فين إيه
 
-| الملف | فيه إيه |
+| الملف (جوه `source/`) | فيه إيه |
 | --- | --- |
 | `src/content.ts` | **كل النصوص والألوان والسعر**: ابدأ من هنا لأي تعديل في الكلام |
 | `src/App.tsx` | الصفحة: الهيدر، شريط التقدّم، ربط السكرول بالفصول، السلة |
@@ -33,9 +46,3 @@ npm run dev
 - السلة تجريبية: مفيش دفع، وبتتمسح لما الصفحة تتقفل.
 - اللي بيفضّلوا تقليل الحركة في إعدادات الجهاز بتظهرلهم الفصول من غير أنيميشن.
 
-## النشر على GitHub Pages
-
-الموقع بيتبني ويتنشر لوحده مع كل push على `main` عن طريق `.github/workflows/deploy.yml`.
-لازم في إعدادات الريبو: **Settings ← Pages ← Source** تختار **GitHub Actions**.
-
-الرابط: https://salmamontasser.github.io/wjood-soap/
