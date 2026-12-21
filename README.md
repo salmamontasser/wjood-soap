@@ -32,3 +32,10 @@ npm run dev
 - المشروع ده اتعاد بناؤه من النسخة المنشورة على Figma Make، والشكل مطابق لها.
 - السلة تجريبية: مفيش دفع، وبتتمسح لما الصفحة تتقفل.
 - اللي بيفضّلوا تقليل الحركة في إعدادات الجهاز بتظهرلهم الفصول من غير أنيميشن.
+
+## النشر على GitHub Pages
+
+الموقع بيتبني ويتنشر لوحده مع كل push على `main` عن طريق `.github/workflows/deploy.yml`.
+لازم في إعدادات الريبو: **Settings ← Pages ← Source** تختار **GitHub Actions**.
+
+الرابط: https://salmamontasser.github.io/wjood-soap/
